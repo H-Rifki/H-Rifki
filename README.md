@@ -1,45 +1,45 @@
-![Rifki • HornetWRT — OpenWrt firmware and LuCI development](./profile.svg)
+![HornetWRT — OpenWrt firmware and LuCI tools](./hornet-brand.svg)
 
-I work on the **Arcadyan AW1000 Gen1**. My focus is making router diagnostics easier to read, from a sudden drop in mobile signal to a spike in WAN traffic.
+<p align="center">
+  <a href="https://github.com/H-Rifki/HornetWRT-Gen1/releases"><strong>Firmware releases</strong></a>　 · 　
+  <a href="https://github.com/H-Rifki/Hornet-Theme/releases"><strong>Theme downloads</strong></a>　 · 　
+  <a href="https://github.com/H-Rifki/aw1000-feed#readme"><strong>Build guide</strong></a>
+</p>
 
-**[Firmware releases ↗](https://github.com/H-Rifki/HornetWRT-Gen1/releases)**　 ·　 **[LuCI theme ↗](https://github.com/H-Rifki/Hornet-Theme/releases)**　 ·　 **[Build guide ↗](https://github.com/H-Rifki/aw1000-feed#readme)**
+## Hi, I’m Rifki.
 
-## Selected work
+I build firmware for the **Arcadyan AW1000 Gen1** and design OpenWrt dashboards. I want to answer a simple question when a connection slows down: did the signal drop, did traffic spike, or is the router struggling?
 
 <table>
 <tr>
-<td width="51%" valign="top">
-
-### [HornetWRT Gen1](https://github.com/H-Rifki/HornetWRT-Gen1)
-
-OpenWrt firmware for the AW1000 Gen1. The current build is in **beta** for controlled testing.
-
-[Explore the source →](https://github.com/H-Rifki/HornetWRT-Gen1)
-
+<td width="48%" valign="middle">
+<a href="https://github.com/H-Rifki/aw1000-feed#screenshots"><img src="https://raw.githubusercontent.com/H-Rifki/aw1000-feed/main/docs/screenshots/dashboard.png" width="100%" alt="AW1000 dashboard with signal, traffic and system graphs"></a>
 </td>
-<td width="49%" valign="top">
+<td width="52%" valign="middle">
 
-### [Hornet Theme](https://github.com/H-Rifki/Hornet-Theme)
+### [AW1000 dashboard](https://github.com/H-Rifki/aw1000-feed)
 
-Arrange LuCI cards around the metrics you use most. Switch between 10 seconds and 15 minutes of network traffic.
+Compare LTE signal, WAN traffic and system load over the same five minutes. Check modem temperature and NSS offload alongside them.
 
-[View release notes →](https://github.com/H-Rifki/Hornet-Theme/releases)
+[Explore the screenshots →](https://github.com/H-Rifki/aw1000-feed#screenshots)
 
 </td>
 </tr>
 </table>
 
-### [AW1000 dashboard](https://github.com/H-Rifki/aw1000-feed)
+### Firmware & interface
 
-Compare mobile signal, throughput and CPU load over the same five minutes. Select the preview to explore the package feed and modem controls.
+**[HornetWRT Gen1](https://github.com/H-Rifki/HornetWRT-Gen1)**　`Beta`  
+OpenWrt builds for controlled testing on the Arcadyan AW1000 Gen1.
 
-[![AW1000 dashboard showing WAN traffic, LTE signal, temperature and NSS offload](https://raw.githubusercontent.com/H-Rifki/aw1000-feed/main/docs/screenshots/dashboard.png)](https://github.com/H-Rifki/aw1000-feed#screenshots)
+**[Hornet Theme](https://github.com/H-Rifki/Hornet-Theme)**　`LuCI`  
+Rearrange dashboard cards and switch between 10 seconds and 15 minutes of live traffic.
 
-### LuCI extensions
+### Router tools
 
-- **[Adblock Mod](https://github.com/H-Rifki/Adblock-mod)** — Manage DNS filtering by service category and custom domain lists.
-- **[Tailscale Mod](https://github.com/H-Rifki/Tailscale-mod)** — Start Tailscale and open its sign-in page from LuCI.
+**[Adblock Mod](https://github.com/H-Rifki/Adblock-mod)**　 Filter DNS requests by service or domain.  
+**[Tailscale Mod](https://github.com/H-Rifki/Tailscale-mod)**　 Start Tailscale and sign in from LuCI.
 
 ---
 
-**Feedback** · Open an issue in English or Bahasa Melayu. Include your router model, firmware version and steps to reproduce the problem.
+<sub>Bug reports welcome in English or Bahasa Melayu. Include your router model, firmware version and steps to reproduce the issue.</sub>

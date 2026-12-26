@@ -1,22 +1,45 @@
-![HornetWRT — OpenWrt firmware and LuCI tools](./hornet.svg)
+![Rifki • HornetWRT — OpenWrt firmware and LuCI development](./profile.svg)
 
-I'm **Rifki**. I build OpenWrt firmware for the Arcadyan AW1000 Gen1 and design LuCI tools that let you manage your router from the dashboard.
+I work on the **Arcadyan AW1000 Gen1**. My focus is making router diagnostics easier to read, from a sudden drop in mobile signal to a spike in WAN traffic.
 
-`OpenWrt` · `LuCI` · `Linux` · `Shell`
+**[Firmware releases ↗](https://github.com/H-Rifki/HornetWRT-Gen1/releases)**　 ·　 **[LuCI theme ↗](https://github.com/H-Rifki/Hornet-Theme/releases)**　 ·　 **[Build guide ↗](https://github.com/H-Rifki/aw1000-feed#readme)**
 
-## Featured projects
+## Selected work
 
-| Project | What you can do |
-| :--- | :--- |
-| **[Hornet Theme](https://github.com/H-Rifki/Hornet-Theme)** | Rearrange dashboard cards and choose your own background in LuCI. |
-| **[Adblock Mod](https://github.com/H-Rifki/Adblock-mod)** | Filter DNS requests by service category or maintain your own domain lists. |
-| **[Tailscale Mod](https://github.com/H-Rifki/Tailscale-mod)** | Start Tailscale and open the sign-in link directly from LuCI. |
-| **[HornetWRT Gen1](https://github.com/H-Rifki/HornetWRT-Gen1)** | Explore **beta** firmware for the Arcadyan AW1000 Gen1. Check the hardware requirements before testing. |
+<table>
+<tr>
+<td width="51%" valign="top">
 
-### Building for the AW1000
+### [HornetWRT Gen1](https://github.com/H-Rifki/HornetWRT-Gen1)
 
-Start with the [package feed and build recipe](https://github.com/H-Rifki/aw1000-feed). The [experimental PPE-NSS configuration](https://github.com/H-Rifki/AW1000_PPE-NSS) is still unverified on hardware.
+OpenWrt firmware for the AW1000 Gen1. The current build is in **beta** for controlled testing.
+
+[Explore the source →](https://github.com/H-Rifki/HornetWRT-Gen1)
+
+</td>
+<td width="49%" valign="top">
+
+### [Hornet Theme](https://github.com/H-Rifki/Hornet-Theme)
+
+Arrange LuCI cards around the metrics you use most. Switch between 10 seconds and 15 minutes of network traffic.
+
+[View release notes →](https://github.com/H-Rifki/Hornet-Theme/releases)
+
+</td>
+</tr>
+</table>
+
+### [AW1000 dashboard](https://github.com/H-Rifki/aw1000-feed)
+
+Compare mobile signal, throughput and CPU load over the same five minutes. Select the preview to explore the package feed and modem controls.
+
+[![AW1000 dashboard showing WAN traffic, LTE signal, temperature and NSS offload](https://raw.githubusercontent.com/H-Rifki/aw1000-feed/main/docs/screenshots/dashboard.png)](https://github.com/H-Rifki/aw1000-feed#screenshots)
+
+### LuCI extensions
+
+- **[Adblock Mod](https://github.com/H-Rifki/Adblock-mod)** — Manage DNS filtering by service category and custom domain lists.
+- **[Tailscale Mod](https://github.com/H-Rifki/Tailscale-mod)** — Start Tailscale and open its sign-in page from LuCI.
 
 ---
 
-**Found a bug?** Open an issue in the relevant repository with your router model, OpenWrt version and steps to reproduce it. English or Bahasa Melayu is welcome.
+**Feedback** · Open an issue in English or Bahasa Melayu. Include your router model, firmware version and steps to reproduce the problem.

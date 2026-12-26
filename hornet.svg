@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 212" width="960" height="212">
+<title>HornetWRT | OpenWrt firmware and LuCI tools</title>
+<defs><pattern id="grid" width="72" height="42" patternUnits="userSpaceOnUse"><path d="M0 0h12l12 21-12 21H0M24 21h24L60 0h12M48 21l12 21h12" fill="none" stroke="#ffc441" opacity=".15"/></pattern><linearGradient id="fade"><stop stop-color="#101319"/><stop offset=".55" stop-color="#101319"/><stop offset="1" stop-color="#101319" stop-opacity="0"/></linearGradient></defs>
+<rect width="960" height="212" rx="16" fill="#17191c"/><rect width="960" height="212" fill="url(#grid)"/><rect width="960" height="212" fill="url(#fade)"/>
+<g transform="translate(119 106)" fill="#ffbf32"><path d="M-16-30L0-40 16-30 10-15H-10ZM-20-8H20L17 5H-17ZM-15 12H15L11 23H-11ZM-9 30H9L0 50Z"/><g id="wing"><path d="M-23-12L-70-51-64-17-25 1Z" fill="#fff2cf"/><path d="M-24 8L-59-8-49 17-21 19ZM-7-36L-22-57-17-56-3-38Z"/></g><use href="#wing" transform="scale(-1 1)"/></g>
+<g font-family="Arial, sans-serif"><text x="222" y="111" font-size="76" font-weight="bold" letter-spacing="-3" fill="#fff">Hornet<tspan fill="#ffbf32">WRT</tspan></text><text x="226" y="152" fill="#d4d9df" font-size="23" letter-spacing="2">OpenWrt firmware &amp; LuCI tools</text></g></svg>

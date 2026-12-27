@@ -17,6 +17,8 @@ I build firmware for the **Arcadyan AW1000 Gen1** and design OpenWrt dashboards.
 </td>
 <td width="52%" valign="middle">
 
+<img src="https://raw.githubusercontent.com/H-Rifki/Hornet-Theme/main/dashboard-src/www/luci-static/hornet/hornet.png" width="64" height="64" alt="HornetWRT">
+
 ### [AW1000 dashboard](https://github.com/H-Rifki/aw1000-feed)
 
 Compare LTE signal, WAN traffic and system load over the same five minutes. Check modem temperature and NSS offload alongside them.
